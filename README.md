@@ -1,0 +1,2 @@
+- Added the `week2-profile` folder inside the repository.
+- Used a generic placeholder avatar image instead of a personal photo for privacy.
